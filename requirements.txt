@@ -1,0 +1,58 @@
+# Python 3.12 / Linux x86_64. Run: bash scripts/install.sh
+# CUDA extensions must match the PyTorch CUDA build and C++ ABI.
+--extra-index-url https://download.pytorch.org/whl/cu129
+--find-links https://data.pyg.org/whl/torch-2.8.0+cu129.html
+--only-binary torch-cluster,torch-scatter,torch-sparse
+
+# ---- Core ----
+torch==2.8.0+cu129
+torchvision==0.23.0+cu129
+torchaudio==2.8.0+cu129
+numpy
+packaging
+pillow
+ninja
+setuptools
+wheel
+
+# ---- PyTorch ecosystem ----
+tensorboard
+tensorboardx
+wandb
+timm
+einops
+scipy
+h5py
+pyyaml
+addict
+plyfile
+termcolor
+ftfy
+regex
+tqdm
+matplotlib
+black
+yapf
+open3d
+
+# ---- PyG (prebuilt wheels, no source compilation) ----
+torch-cluster==1.6.3+pt28cu129
+torch-scatter==2.1.2+pt28cu129
+torch-sparse==0.6.18+pt28cu129
+torch-geometric
+
+# ---- Sparse / 3D ----
+spconv-cu126==2.3.8
+ocnn==2.3.3
+# flash-attn is installed by scripts/install.sh after PyTorch is available.
+
+# ---- Finetuning ----
+transformers
+peft
+
+# ---- Git dependencies ----
+# git+https://github.com/openai/CLIP.git
+
+# pointops is built by scripts/install.sh after PyTorch is installed.
+# ---- Image processing ----
+opencv-python
