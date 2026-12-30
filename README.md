@@ -1,6 +1,25 @@
 # Just Point Transformers <!-- omit from toc -->
 
-This repository contains the official implementation of the paper [Just Point Transformers](https://arxiv.org/abs/2612.11389).
+
+![Just Point Transformers (JPT)](teaser.jpg)
+
+**How simple can a state-of-the-art point transformer be?**
+
+I kept coming back to this question after creating [OctFormer](https://arxiv.org/abs/2305.03045) and co-authoring [PTv3](https://arxiv.org/abs/2312.10035).
+Both models use multiscale backbones and rely on sparse convolutions to encode relative point positions.
+PTv3 even switches among four space-filling curves.
+
+[**Just Point Transformers (JPT)**](https://arxiv.org/abs/2612.11389) is my answer.
+
+- No sparse convolutions ([PTv3](https://arxiv.org/abs/2312.10035), [LitePT](https://arxiv.org/abs/2512.13689))
+- No sparse CNN teacher ([Volt](https://arxiv.org/abs/2604.19609))
+- No multiscale backbone ([PTv3](https://arxiv.org/abs/2312.10035), [LitePT](https://arxiv.org/abs/2512.13689), [OctFormer](https://arxiv.org/abs/2305.03045))
+- No switching between space-filling curves ([PTv3](https://arxiv.org/abs/2312.10035), [LitePT](https://arxiv.org/abs/2512.13689))
+
+Even without these components, JPT achieves **state-of-the-art results on Waymo, nuScenes, and Structured3D**.
+
+[Get started with JPT](#1-installation) · [Download trained models and training logs from Hugging Face](https://huggingface.co/wangps/jpt/tree/main)
+
 
 ## Contents <!-- omit from toc -->
 
@@ -11,6 +30,7 @@ This repository contains the official implementation of the paper [Just Point Tr
 - [5. ScanNet/ScanNet200 Segmentation](#5-scannetscannet200-segmentation)
 - [6. ScanNet Instance Segmentation](#6-scannet-instance-segmentation)
 - [7. Acknowledgements](#7-acknowledgements)
+
 
 
 ## 1. Installation
