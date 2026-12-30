@@ -1,5 +1,4 @@
-# Just Point Transformers <!-- omit from toc -->
-
+<!-- # Just Point Transformers -->
 
 ![Just Point Transformers (JPT)](teaser.jpg)
 
