@@ -62,7 +62,7 @@ scheduler = dict(
     pct_start=0.05,
     anneal_strategy="cos",
     div_factor=10.0,
-    final_div_factor=10.0,
+    final_div_factor=1.0,
 )
 
 # dataset settings

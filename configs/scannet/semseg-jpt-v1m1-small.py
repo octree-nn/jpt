@@ -27,7 +27,7 @@ model = dict(
         up_mlp_dim=128,
         rope_theta=1000.0,
         patch_size=1024,
-        token_keep_ratio=0.75,
+        token_keep_ratio=0.5,
         freq_split=(12, 12, 8),
         grid_sizes=(2, 2),
         point_norm="batch_norm",
@@ -49,7 +49,7 @@ model = dict(
 )
 
 # scheduler settings
-epoch = 800
+epoch = 1000
 optimizer = dict(type="AdamW", lr=0.001, weight_decay=0.05)
 scheduler = dict(
     type="OneCycleLR",
@@ -57,7 +57,7 @@ scheduler = dict(
     pct_start=0.05,
     anneal_strategy="cos",
     div_factor=10.0,
-    final_div_factor=10.0,
+    final_div_factor=1.0,
 )
 
 # dataset settings

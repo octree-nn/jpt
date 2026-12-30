@@ -11,3 +11,6 @@ model = dict(
         up_mlp_dim=256,
     ),
 )
+
+# scheduler settings
+scheduler = dict(final_div_factor=10.0)

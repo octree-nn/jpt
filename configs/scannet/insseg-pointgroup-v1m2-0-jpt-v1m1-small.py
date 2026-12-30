@@ -57,7 +57,7 @@ model = dict(
         use_checkpoint=True,
         cross_attn_rng=-1,
         adjust_patch=True,
-        global_attn_num=0,
+        global_attn_num=2,
         with_pre_layer=False,
     ),
     backbone_out_channels=128,

@@ -7,6 +7,7 @@ mix_prob = 0.8
 empty_cache = False
 enable_amp = True
 use_ema = True
+clip_grad = 1.0
 amp_dtype = "bfloat16"
 
 

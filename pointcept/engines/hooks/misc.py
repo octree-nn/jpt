@@ -210,7 +210,7 @@ class CheckpointSaver(HookBase):
                         if self.trainer.cfg.enable_amp
                         else None
                     ),
-                    "best_metric_value": self.trainer.best_metric_value,
+                    "best_metric_value": float(self.trainer.best_metric_value),
                 },
                 filename + ".tmp",
             )

@@ -8,6 +8,7 @@ model = dict(
         depth=12,
         num_heads=12,
         up_mlp_dim=256,
-        with_pre_layer=False,
+        global_attn_num=0,
+        with_pre_layer=True,
     ),
 )
